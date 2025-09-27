@@ -1,4 +1,4 @@
-.body{
+body{
   background-color: hsl(0, 0%, 10%);
 }
 .to-do-list{
@@ -8,6 +8,7 @@
 }
 h1 {
   font-size: 4rem;
+  color: white;
 }
 button{
   font-size: 1.7rem;
@@ -72,7 +73,6 @@ li{
   padding: 8px 12px;
   font-size: 1.4rem;
   margin-left: 10px;
-
 }
 
 /*body {
