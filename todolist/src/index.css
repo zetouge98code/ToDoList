@@ -1,3 +1,6 @@
+.body{
+  background-color: hsl(0, 0%, 10%);
+}
 .to-do-list{
   font-family: Arial, sans-serif;
   text-align: center;
@@ -33,6 +36,43 @@ button{
 }
 .move-button:hover{
   background-color: rgb(43, 46, 173);
+}
+input[type="text"]{
+  font-size: 1.6rem;
+  padding: 10px;
+  border: 2px solid hsla(0, 0%, 80%, 0.5);
+  border-radius: 5px;
+  color: hsla(0, 0%, 0%, 0.5);
+}
+ol{
+  padding: 0;
+}
+li{
+  font-size: 2rem;
+  font-weight: bold;
+  padding: 15px;
+  background-color: hsl(0, 0%, 97%);
+  margin-bottom: 10px;
+  border: 3px solid hsl(0, 0%, 85%, 0.75);
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+}
+.text{
+  /* basically the next three lines after this equates to the line below this line*/
+  flex: 1; 
+
+  /*
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0%;
+  */
+}
+.delete-button, .move-button{
+  padding: 8px 12px;
+  font-size: 1.4rem;
+  margin-left: 10px;
+
 }
 
 /*body {
